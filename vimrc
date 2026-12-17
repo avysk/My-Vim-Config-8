@@ -154,6 +154,8 @@ Plug 'avysk/vim-fortran-fpm' | Plug 'avysk/vim-fortran-fpm-msx'
 Plug 'lambdalisue/vim-fullscreen'
 if executable('llama-server')
   let g:ollama_no_tab_map = v:true
+  let g:ollama_skip_setup = 1
+  execute "source " .. g:_myvim_configdir .. "/config/ollama.vim"
   Plug 'gergap/vim-ollama'
 endif
 Plug 'junegunn/vim-peekaboo'
