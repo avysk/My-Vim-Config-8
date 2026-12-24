@@ -139,7 +139,10 @@ execute "source " .. g:_myvim_configdir .. "/coc.vim"
 "}}}3
 
 Plug 'arcticicestudio/nord-vim' | Plug 'reedes/vim-colors-pencil' | Plug 'lifepillar/vim-solarized8' | Plug 'avysk/vim-msx-colors'
-
+" {{{3 Oberon
+Plug 'ericscharff/vim-oberon'
+au BufRead,BufNewFile *.obn setfiletype oberon
+" }}}3
 Plug 'vim-scripts/DrawIt'
 Plug 'Konfekt/FastFold' | Plug 'tmhedberg/SimpylFold'
 Plug 'airblade/vim-gitgutter', {'branch': 'main'}
