@@ -153,6 +153,7 @@ Plug 'unisonweb/unison', { 'branch': 'trunk', 'rtp': 'editor-support/vim' }
 Plug 'avysk/vim-fortran-fpm' | Plug 'avysk/vim-fortran-fpm-msx'
 Plug 'lambdalisue/vim-fullscreen'
 if executable('llama-server')
+  let $OPENAI_API_KEY='not_needed'
   let g:ollama_no_tab_map = v:true
   let g:ollama_skip_setup = 1
   execute "source " .. g:_myvim_configdir .. "/config/ollama.vim"
