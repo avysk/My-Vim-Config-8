@@ -147,5 +147,9 @@
       "command": "zls",
       "filetypes": ["zig", "zon"]
     }
+  },
+  "json.schemaDownload.trustedDomains": {
+    "https://opencode.ai": true,
+    "https://models.dev": true
   }
 }
